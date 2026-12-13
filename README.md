@@ -10,9 +10,9 @@ Experiencia liderando equipos multidisciplinarios y proyectos de Business Intell
 
 ### 🛠️ Tecnologías y herramientas
 
-- **Análisis y Visaulzación de datos**: Power BI, Excel, R Studio
+- **Análisis y Visaulzación de datos**: Power BI, Excel,Tebleu, Knime
 - **Bases de datos**: PostgreSQL, MySQL, Mongo DB, SQL Server
-- **Otros**: SAP QM, Office 365, Python. Salesforce
+- **Otros**: SAP HANA, Office 365, Python, Salesforce
 
 ---
 
